@@ -3,6 +3,8 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/EstruturadeDados.iml" filepath="$PROJECT_DIR$/EstruturadeDados.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Negativos/Negativos.iml" filepath="$PROJECT_DIR$/Negativos/Negativos.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Vetor/Vetor.iml" filepath="$PROJECT_DIR$/Vetor/Vetor.iml" />
     </modules>
   </component>
 </project>
