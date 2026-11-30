@@ -2,6 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/Alturas/Alturas.iml" filepath="$PROJECT_DIR$/Alturas/Alturas.iml" />
       <module fileurl="file://$PROJECT_DIR$/EstruturadeDados.iml" filepath="$PROJECT_DIR$/EstruturadeDados.iml" />
       <module fileurl="file://$PROJECT_DIR$/Negativos/Negativos.iml" filepath="$PROJECT_DIR$/Negativos/Negativos.iml" />
       <module fileurl="file://$PROJECT_DIR$/Soma Vetor/Soma Vetor.iml" filepath="$PROJECT_DIR$/Soma Vetor/Soma Vetor.iml" />

@@ -1,0 +1,52 @@
+import java.util.Locale;
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        Locale.setDefault(Locale.US);
+        int n;
+
+        System.out.print("Quantas pessoas serao digitadas? ");
+        n = sc.nextInt();
+        String[] nomes = new String[n];
+        int[] idades = new int[n];
+        double[] alturas = new double[n];
+
+
+        for (int i=0; i<n; i++){
+            System.out.println("Dados da " + (i+1) + "a pessoa: ");
+            System.out.println("Nome: ");
+            nomes[i] = sc.next();
+            System.out.println("Idade: ");
+            idades[i] = sc.nextInt();
+            System.out.println("Altura: ");
+            alturas[i] = sc.nextDouble();
+           // soma += vect[i];
+        }
+        double soma = 0.0;
+        for (int i=0; i<n; i++){
+            soma = soma + alturas[i];
+        }
+        double mediaAlturas = soma /n;
+        System.out.println();
+        System.out.println("Altura média: %.2f%n" + mediaAlturas);
+
+        int cont = 0;
+        for (int i=0; i<n; i++) {
+            if (idades[i] < 16) {
+                cont = cont + 1;
+            }
+        }
+        double percent = cont * 100.0 / n;
+        System.out.printf("Pessoas com menos de 16 Anos: %.1f%%%n" + percent);
+
+
+        for (int i=0; i<n; i++) {
+            if (idades[i] < 16) {
+                System.out.println(nomes[i]);
+            }
+        }
+        sc.close();
+    }
+}
