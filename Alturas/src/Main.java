@@ -22,7 +22,6 @@ public class Main {
             idades[i] = sc.nextInt();
             System.out.println("Altura: ");
             alturas[i] = sc.nextDouble();
-           // soma += vect[i];
         }
         double soma = 0.0;
         for (int i=0; i<n; i++){
@@ -30,7 +29,7 @@ public class Main {
         }
         double mediaAlturas = soma /n;
         System.out.println();
-        System.out.println("Altura média: %.2f%n" + mediaAlturas);
+        System.out.println("Altura média: "  + mediaAlturas);
 
         int cont = 0;
         for (int i=0; i<n; i++) {
@@ -39,7 +38,7 @@ public class Main {
             }
         }
         double percent = cont * 100.0 / n;
-        System.out.printf("Pessoas com menos de 16 Anos: %.1f%%%n" + percent);
+        System.out.println("Pessoas com menos de 16 Anos: " + percent + "%");
 
 
         for (int i=0; i<n; i++) {
