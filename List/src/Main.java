@@ -12,16 +12,19 @@ public class Main {
         list.add("Ana");
         list.add("Susuna");
         list.add("Eliane");
+        list.add("Bob");
         System.out.println(list.size());
 
         for (String x : list) {
             System.out.println(x);
         }
         System.out.println("-----------------");
-        list.removeIf(x -> x.charAt(0) == 'M');
+        list.removeIf(x -> x.charAt(0) == 'M'); //Remove apenas iniciais "M"
         for (String x : list) {
             System.out.println(x);
 
         }
+        System.out.println("-------------------");
+        System.out.println("Index of Bob: " + list.indexOf("Bob"));
     }
 }
