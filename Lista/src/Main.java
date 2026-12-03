@@ -1,4 +1,4 @@
-import java.util.ArrayList;
+/*import java.util.ArrayList;
 import java.util.List;
 
 public class Main {
@@ -20,5 +20,30 @@ public class Main {
         System.out.println("Index of Maça: " + lista.indexOf("Maça"));
         System.out.println("Index of Uva: " + lista.indexOf("Uva"));
 
+    }
+}*/
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class Main {
+    public static void main(String[] args) {
+        List<String> lista  = new ArrayList<String>();
+
+        lista.add("Bmw");
+        lista.add("Ferrari");
+        lista.add("Honda Accord");
+        lista.add("Honda Civic");
+        lista.add("Renault Boreal");
+
+        for (String y : lista) {
+            System.out.println(y);
+            System.out.println("------------------");
+        }
+        lista.removeIf(x -> x.charAt(0) == 'H');
+        for (String x : lista) {
+            System.out.println(x);
+        }
+        System.out.println("Index of: Bmw" + lista.indexOf("Bmw"));
     }
 }
