@@ -22,6 +22,9 @@ public class Main {
         for(int i=0; i<n; i++) {
             if (numeros[i]%2==0) {
                 System.out.println("NUMEROS PARES: " +  numeros[i]);
+                /*
+                proximo passo somar penas N pares
+                 */
                 //int soma = numeros[i] + numeros[i];
                // System.out.println("A soma dos numeros pares: " + soma);
                 nPares++;
