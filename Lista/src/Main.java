@@ -11,7 +11,7 @@ public class Main {
         lista.add("Pera");
 
         System.out.println(lista.size());
-
+        lista.removeIf(y -> y. charAt(0) == 'P');
         for (String y :  lista) {
             System.out.println(y);
         }
