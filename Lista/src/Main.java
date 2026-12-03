@@ -16,9 +16,9 @@ public class Main {
             System.out.println(y);
         }
         System.out.println("-----------------");
-        for (String x : lista) {
-            lista.remove(2);
-            System.out.println(lista);
-        }
+        //Posição do indici
+        System.out.println("Index of Maça: " + lista.indexOf("Maça"));
+        System.out.println("Index of Uva: " + lista.indexOf("Uva"));
+
     }
 }
