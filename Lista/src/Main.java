@@ -45,5 +45,6 @@ public class Main {
             System.out.println(x);
         }
         System.out.println("Index of: Bmw" + lista.indexOf("Bmw"));
+        System.out.println("Index of: Ferrari" + lista.indexOf("Ferrari"));
     }
 }
